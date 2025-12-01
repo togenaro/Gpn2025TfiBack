@@ -1,0 +1,11 @@
+## Ignorar carpetas temporales de Visual Studio
+.vs/
+
+## Ignorar resultados de compilación (ocupan mucho y se regeneran)
+bin/
+obj/
+
+## Archivos de usuario específicos (configuraciones personales)
+*.user
+*.userosscache
+*.suo
