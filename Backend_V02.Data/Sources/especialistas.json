@@ -1,0 +1,23 @@
+[
+    {
+        "Id": "e4c18495-e0b2-5e4c-03c9-234567890001",
+        "Nombre": "Ana",
+        "Apellido": "Martinez",
+        "Especialidad": "EcoDopplerColor",
+        "Matricula": "MN1001"
+    },
+    {
+        "Id": "e4c18495-e0b2-5e4c-03c9-234567890002",
+        "Nombre": "Pedro",
+        "Apellido": "Sanchez",
+        "Especialidad": "ResonanciaMagnetica",
+        "Matricula": "MN1002"
+    },
+    {
+        "Id": "e4c18495-e0b2-5e4c-03c9-234567890003",
+        "Nombre": "Laura",
+        "Apellido": "Diaz",
+        "Especialidad": "TomografiaMulticorte",
+        "Matricula": "MN1003"
+    }
+]

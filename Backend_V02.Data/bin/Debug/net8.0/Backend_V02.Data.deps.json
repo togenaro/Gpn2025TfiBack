@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Backend_V02.Data/1.0.0": {
+        "dependencies": {
+          "Backend_V02.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Backend_V02.Data.dll": {}
+        }
+      },
+      "Backend_V02.Domain/1.0.0": {
+        "runtime": {
+          "Backend_V02.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Backend_V02.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Backend_V02.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

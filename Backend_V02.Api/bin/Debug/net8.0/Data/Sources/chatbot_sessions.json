@@ -1,0 +1,32 @@
+[
+  {
+    "PhoneNumber": "5493811234567",
+    "CurrentStep": "Menu",
+    "TempData": {
+      "PacienteId": "c687f9f7-ed65-4dd9-9185-fb181dd43ef0"
+    }
+  },
+  {
+    "PhoneNumber": "5493813326697",
+    "CurrentStep": "Menu",
+    "TempData": {
+      "PacienteId": "c687f9f7-ed65-4dd9-9185-fb181dd43ef0",
+      "PacienteNombre": "Genaro Toledo"
+    }
+  },
+  {
+    "PhoneNumber": "5493853326697",
+    "CurrentStep": "Menu",
+    "TempData": {
+      "PacienteId": "c687f9f7-ed65-4dd9-9185-fb181dd43ef0",
+      "PacienteNombre": "Genaro Toledo"
+    }
+  },
+  {
+    "PhoneNumber": "543813326697",
+    "CurrentStep": "Menu",
+    "TempData": {
+      "PacienteId": "c687f9f7-ed65-4dd9-9185-fb181dd43ef0"
+    }
+  }
+]

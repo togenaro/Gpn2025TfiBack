@@ -1,0 +1,30 @@
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Data.deps.json
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Data.dll
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Data.pdb
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Domain.dll
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Domain.pdb
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.csproj.AssemblyReference.cache
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.AssemblyInfoInputs.cache
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.AssemblyInfo.cs
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.csproj.CoreCompileInputs.cache
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_.F283C0B0.Up2Date
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.dll
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\refint\Backend_V02.Data.dll
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.pdb
+C:\Users\Genaro\Downloads\TurnosMatsa\backend_v02\Backend_V02.Data\obj\Debug\net8.0\ref\Backend_V02.Data.dll
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Data.deps.json
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Data.dll
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Data.pdb
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Domain.dll
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\bin\Debug\net8.0\Backend_V02.Domain.pdb
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.csproj.AssemblyReference.cache
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.AssemblyInfoInputs.cache
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.AssemblyInfo.cs
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.csproj.CoreCompileInputs.cache
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_.F283C0B0.Up2Date
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.dll
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\refint\Backend_V02.Data.dll
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\Backend_V02.Data.pdb
+D:\Universidad\TERCER AÑO\GESTIÓN DE PROCESOS DE NEGOCIOS\TRABAJOS\TRABAJO FINAL INTEGRADOR\DESARROLLO\MATSA - API RESTful\backend_v02\Backend_V02.Data\obj\Debug\net8.0\ref\Backend_V02.Data.dll

@@ -1,0 +1,38 @@
+[
+  {
+    "Nombre": "Juan",
+    "Apellido": "Perez",
+    "Dni": "12345678",
+    "Email": "juan.perez@example.com",
+    "Telefono": "1112345678",
+    "ObraSocial": "OSDE",
+    "Id": "d3b07384-d9a1-4d3b-92b8-123456789001"
+  },
+  {
+    "Nombre": "Maria",
+    "Apellido": "Gomez",
+    "Dni": "87654321",
+    "Email": "maria.gomez@example.com",
+    "Telefono": "1187654321",
+    "ObraSocial": "Swiss Medical",
+    "Id": "d3b07384-d9a1-4d3b-92b8-123456789002"
+  },
+  {
+    "Nombre": "Carlos",
+    "Apellido": "Lopez",
+    "Dni": "11223344",
+    "Email": "carlos.lopez@example.com",
+    "Telefono": "1133445566",
+    "ObraSocial": "Galeno",
+    "Id": "d3b07384-d9a1-4d3b-92b8-123456789003"
+  },
+  {
+    "Nombre": "Genaro",
+    "Apellido": "Toledo",
+    "Dni": "44030752",
+    "Email": "genaro.toledo@alu.frt.utn.edu.ar",
+    "Telefono": "3813326697",
+    "ObraSocial": "OSDE",
+    "Id": "c687f9f7-ed65-4dd9-9185-fb181dd43ef0"
+  }
+]

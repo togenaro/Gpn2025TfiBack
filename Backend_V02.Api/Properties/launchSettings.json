@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Backend_V02.Api": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://0.0.0.0:5000;https://0.0.0.0:5001"
+    }
+  }
+}
